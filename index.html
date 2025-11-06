@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Quicksand:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Grade Calculator ✨</h1>
+        <div class="form">
+            <input type="text" id="first_name" placeholder="First Name">
+            <input type="text" id="last_name" placeholder="Last Name">
+            <input type="number" id="science" placeholder="Science Grade">
+            <input type="number" id="math" placeholder="Math Grade">
+            <input type="number" id="english" placeholder="English Grade">
+            <input type="number" id="filipino" placeholder="Filipino Grade">
+            <input type="number" id="ict" placeholder="ICT Grade">
+            <input type="number" id="pe" placeholder="PE Grade">
+            <button py-click="calculate_gwa">Calculate</button>
+        </div>
+        <div id="student_info" class="info"></div>
+        <div id="summary" class="summary"></div>
+        <div id="output" class="output"></div>
+    </div>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
+
